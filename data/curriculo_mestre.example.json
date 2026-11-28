@@ -1,0 +1,99 @@
+{
+  "dados_pessoais": {
+    "nome": "Nome Completo do Candidato",
+    "cep": "00000-000",
+    "bairro": "Bairro Exemplo",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "telefone": "(11) 90000-0000",
+    "email": "candidato@exemplo.com",
+    "linkedin": "linkedin.com/in/usuario-exemplo",
+    "github": "github.com/usuario-exemplo"
+  },
+  "regras_candidatura": {
+    "clt_ate_45min_salario_minimo": 1800.00,
+    "clt_acima_45min_salario_minimo": 2300.00,
+    "estagio_tempo_maximo_minutos": 90,
+    "aceita_remoto": true,
+    "aceita_hibrido": true
+  },
+  "formacao": [
+    {
+      "curso": "Bacharelado em Ciência da Computação",
+      "instituicao": "Universidade Exemplo",
+      "periodo": "2026 - 2029 (2º Semestre)",
+      "area": "TI"
+    }
+  ],
+  "cursos_complementares": [
+    {
+      "nome": "Lógica de Programação e Orientação a Objetos em Java",
+      "instituicao": "Plataforma de Ensino Exemplo",
+      "area": "TI"
+    },
+    {
+      "nome": "Rotinas Administrativas, Contabilidade Básica e Informática",
+      "instituicao": "Instituição Exemplo",
+      "area": "ADM/TI"
+    }
+  ],
+  "experiencias": [
+    {
+      "cargo": "Jovem Aprendiz Administrativo",
+      "empresa": "Empresa Exemplo Ltda",
+      "periodo": "1 ano e 6 meses",
+      "area": "ADM",
+      "atividades": [
+        "Rotinas administrativas, controle e análise de dados em planilhas Excel",
+        "Operação de sistemas internos e organização de arquivos físicos e digitais",
+        "Otimização de formulários internos para redução de custos com impressão"
+      ]
+    }
+  ],
+  "projetos_ti": [
+    {
+      "nome": "Sistema de Gestão de Tarefas",
+      "descricao": "Aplicação web full-stack com controle de acesso por perfil e operações CRUD.",
+      "tecnologias": ["Java", "Spring Boot", "React", "REST API"]
+    },
+    {
+      "nome": "API RESTful de Persistência",
+      "descricao": "Serviço back-end com mapeamento relacional de entidades e integração com banco de dados.",
+      "tecnologias": ["Java", "Spring Boot", "JPA/Hibernate", "MySQL"]
+    }
+  ],
+  "hard_skills": {
+    "ti": [
+      "Java",
+      "Spring Boot",
+      "POO",
+      "REST APIs",
+      "MySQL",
+      "SQL Server",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Python",
+      "Git/GitHub",
+      "Postman",
+      "Hardware"
+    ],
+    "adm": [
+      "Pacote Office (Excel, Word, PowerPoint)",
+      "Gestão de Documentos",
+      "Análise de Dados em Planilhas",
+      "Contabilidade Básica",
+      "Rotinas Administrativas",
+      "Scrum",
+      "Kanban"
+    ]
+  },
+  "soft_skills": [
+    "Comunicação clara",
+    "Organização e atenção a detalhes",
+    "Resolução analítica de problemas",
+    "Adaptabilidade",
+    "Trabalho em equipe"
+  ]
+}
