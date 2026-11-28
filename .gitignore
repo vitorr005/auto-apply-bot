@@ -1,0 +1,14 @@
+# Ambientes virtuais Python
+venv/
+.venv/
+
+# Variáveis de ambiente e segredos (NUNCA subir para o GitHub)
+.env
+
+# Dados pessoais e currículos gerados
+data/curriculo_mestre.json
+output/*.pdf
+
+# Cache do Python
+__pycache__/
+*.pyc
