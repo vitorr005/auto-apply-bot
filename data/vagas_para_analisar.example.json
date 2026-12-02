@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Estágio em Desenvolvimento Java / Back-end",
+    "empresa": "Tech Exemplo",
+    "link_ou_email": "rh@exemplo.com",
+    "tipo_envio": "portal",
+    "descricao": "Vaga de estágio em desenvolvimento back-end Java com Spring Boot e MySQL. Modelo híbrido na Zona Leste / Tatuapé - SP. Bolsa de R$ 1.700,00 + VT + VR. Cursando Ciência da Computação a partir do 2º semestre."
+  },
+  {
+    "titulo": "Assistente Administrativo",
+    "empresa": "Empresa Longe Ltda",
+    "link_ou_email": "https://portal.exemplo.com/vaga/123",
+    "tipo_envio": "portal",
+    "descricao": "Assistente administrativo presencial em Barueri / Alphaville - SP. Salário: R$ 1.850,00. Rotinas de Excel e arquivo."
+  }
+]
