@@ -12,3 +12,9 @@ output/*.pdf
 # Cache do Python
 __pycache__/
 *.pyc
+
+# arquivos sensíveis
+curriculo_mestre.json
+
+# Lista local de vagas para processar
+data/vagas_para_analisar.json
