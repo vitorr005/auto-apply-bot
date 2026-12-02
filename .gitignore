@@ -15,3 +15,6 @@ __pycache__/
 
 # arquivos sensíveis
 curriculo_mestre.json
+
+# Lista local de vagas para processar
+data/vagas_para_analisar.json
